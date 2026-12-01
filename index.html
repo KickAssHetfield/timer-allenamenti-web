@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Timer Allenamenti</title>
+
+    <!-- App web installabile (Safari → Condividi → Aggiungi alla schermata Home) -->
+    <link rel="manifest" href="manifest.json" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Timer" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#0E0F12" />
+
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background: #0e0f12;
+      }
+      body {
+        overflow: hidden;
+        /* niente selezione del testo / menu del tocco lungo / zoom col doppio tocco */
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+        overscroll-behavior: none;
+      }
+      input {
+        -webkit-user-select: text;
+        user-select: text;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('sw.js').catch(function (e) {
+            console.warn('Service worker non registrato', e);
+          });
+        });
+      }
+    </script>
+  <meta name="theme-color" content="#0E0F12">
+<link rel="icon" href="/timer-allenamenti-web/favicon.ico"/></head>
+
+  <body>
+    <noscript>Per usare il timer serve JavaScript.</noscript>
+    <div id="root"></div>
+  <script src="/timer-allenamenti-web/_expo/static/js/web/index-d541a195b7a3cf45edc8be299cea3b2f.js" defer></script>
+</body>
+</html>
